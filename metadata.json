@@ -1,0 +1,6 @@
+{
+  "name": "Love Effect",
+  "description": "Discover your romantic vibe and Love Effect with your crush.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
